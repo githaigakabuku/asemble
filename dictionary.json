@@ -1,0 +1,19 @@
+{
+    "word_to_code": {
+        "hello": "#1",
+        "world": "#2",
+        "this": "#3",
+        "is": "#4",
+        "a": "#5",
+        "test": "#6"
+    },
+    "code_to_word": {
+        "#1": "hello",
+        "#2": "world",
+        "#3": "this",
+        "#4": "is",
+        "#5": "a",
+        "#6": "test"
+    },
+    "next_id": 7
+}
